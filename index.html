@@ -63,7 +63,7 @@
   .book p{color:var(--soft);max-width:440px}
   .book .meta{margin-top:28px;color:var(--muted);font-size:14px}
   /* contact */
-  .contact{text-align:center;padding:120px 0}
+  .contact{text-align:center;padding:112px 0;border-bottom:none}
   .contact h2{font-size:clamp(34px,6vw,72px);margin-bottom:36px}
   .socials{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
   footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:28px 0;color:var(--muted);font-size:13px}
@@ -76,12 +76,23 @@
     .book{grid-template-columns:1fr;gap:36px}.photos,.stock{gap:16px}.head{flex-wrap:wrap;gap:8px 16px}
   }
   @media (max-width:520px){.photos{grid-template-columns:1fr}.menu a:nth-child(n+4){display:none}}
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:start}
+  .about p{font-size:clamp(20px,2.4vw,28px);line-height:1.4;letter-spacing:-.01em;color:var(--soft)}
+  .about ul{list-style:none;border-top:1px solid var(--line)}
+  .about li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .about li span{color:var(--muted)}
+  .clead{max-width:520px;margin:0 auto 28px;color:var(--soft);font-size:18px}
+  .mail{display:inline-block;font-size:clamp(22px,4.5vw,48px);font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--line2);padding-bottom:4px;margin-bottom:36px;word-break:break-all;transition:border-color .2s}
+  .mail:hover{border-color:var(--text)}
+  .fl{display:flex;gap:24px}.fl a:hover{color:var(--text)}
+  .contact .head{justify-content:center}
+  @media (max-width:760px){.about{grid-template-columns:1fr;gap:32px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="avatar.png" alt="">Aravindhan Chandran</a>
-  <nav class="menu"><a href="#book">Book</a><a href="#photography">Photography</a><a href="#stock">Stock</a><a href="#contact">Contact</a></nav>
+  <nav class="menu"><a href="#about">About</a><a href="#book">Book</a><a href="#photography">Photography</a><a href="#stock">Stock</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -93,12 +104,24 @@
   <p class="lede">I build things, write stories and photograph landscapes. This is a small collection of my work.</p>
   <div class="btns">
     <a class="btn solid" href="#photography">View work</a>
-    <a class="btn" href="#contact">Get in touch</a>
+    <a class="btn" href="#contact">Contact me</a>
   </div>
 </div>
 
+<section id="about" class="rv">
+  <div class="head"><span class="num">01</span><h2>About</h2></div>
+  <div class="about">
+    <p>I'm an engineer who also writes and photographs. My work spans a debut novella, landscape photography from South India, and 3D science illustrations available as stock images.</p>
+    <ul>
+      <li><span>Writing</span>The Lost Man, a novella</li>
+      <li><span>Photography</span>Landscapes and heritage, on 500px</li>
+      <li><span>Illustration</span>Space and science art, on Adobe Stock</li>
+    </ul>
+  </div>
+</section>
+
 <section id="book" class="rv">
-  <div class="head"><span class="num">01</span><h2>Book</h2></div>
+  <div class="head"><span class="num">02</span><h2>Book</h2></div>
   <div class="book">
     <div class="fig"><img src="book.jpg" alt="The Lost Man cover"></div>
     <div>
@@ -111,7 +134,7 @@
 </section>
 
 <section id="photography" class="rv">
-  <div class="head"><span class="num">02</span><h2>Photography</h2><a class="more" href="https://500px.com/p/aravindhan2529">All photos on 500px →</a></div>
+  <div class="head"><span class="num">03</span><h2>Photography</h2><a class="more" href="https://500px.com/p/aravindhan2529">All photos on 500px →</a></div>
   <div class="photos">
     <div><a class="fig" href="https://500px.com/photo/6e4Qv6VFkO8"><img src="tea.jpg" alt="Tea hills of the Nilgiris"></a><div class="cap">Tea hills<small>Nilgiris</small></div></div>
     <div><a class="fig" href="https://500px.com/photo/d4hmK1CcpUd"><img src="temple.jpg" alt="Marudhamalai temple in mist"></a><div class="cap">Marudhamalai in mist<small>Coimbatore</small></div></div>
@@ -121,22 +144,21 @@
 </section>
 
 <section id="stock" class="rv">
-  <div class="head"><span class="num">03</span><h2>Stock images</h2><a class="more" href="https://stock.adobe.com/contributor/213776484/Aravindhan%20Chandran">All on Adobe Stock →</a></div>
+  <div class="head"><span class="num">04</span><h2>Stock images</h2><a class="more" href="https://stock.adobe.com/contributor/213776484/Aravindhan%20Chandran">All on Adobe Stock →</a></div>
   <div class="stock">
     <div><a class="fig" href="https://stock.adobe.com/images/bright-comet-in-space-with-a-blue-ion-tail-of-solar-wind-streamers-and-a-curved-golden-dust-tail-against-a-dark-star-field-astronomy-science-computer-generated-3d-illustration/2271255979"><img src="comet.jpg" alt="Comet illustration"></a><div class="cap">Comet with ion and dust tails<small>Adobe Stock</small></div></div>
     <div><a class="fig" href="https://stock.adobe.com/images/black-hole-with-lensed-accretion-disk-and-antimatter-plasma-concept/2265948619"><img src="blackhole.jpg" alt="Black hole illustration"></a><div class="cap">Black hole with accretion disk<small>Adobe Stock</small></div></div>
   </div>
 </section>
 
-<div id="contact" class="contact rv">
-  <h2>Get in touch.</h2>
-  <div class="socials">
-    <a class="btn solid" href="https://t.me/AravindhanChandran">Telegram</a>
-    <a class="btn" href="mailto:aravindhan2529@gmail.com">aravindhan2529@gmail.com</a>
-  </div>
-</div>
+<section id="contact" class="contact rv">
+  <div class="head"><span class="num">05</span><h2>Contact</h2></div>
+  <p class="clead">Open to conversations about projects, collaborations and my work. The quickest way to reach me is email or Telegram.</p>
+  <a class="mail" href="mailto:aravindhan2529@gmail.com">aravindhan2529@gmail.com</a>
+  <div class="socials"><a class="btn solid" href="https://t.me/AravindhanChandran">Message on Telegram</a></div>
+</section>
 
-<footer><span>© 2026 Aravindhan Chandran</span><a href="#top">Back to top ↑</a></footer>
+<footer><span>© 2026 Aravindhan Chandran</span><span class="fl"><a href="mailto:aravindhan2529@gmail.com">Email</a><a href="https://t.me/AravindhanChandran">Telegram</a><a href="#top">Back to top ↑</a></span></footer>
 
 </div>
 </main>
